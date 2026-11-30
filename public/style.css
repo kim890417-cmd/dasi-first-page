@@ -109,3 +109,19 @@ h1 { margin: 0; font-weight: 600; line-height: 1.28; }
   .feature > img { height: auto; }
   .work-heading .cover { max-width: 19rem; }
 }
+
+.afterword {
+  max-width: 42rem;
+  margin-inline: auto;
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+  line-height: 1.9;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+.afterword h2 {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.3rem, 3vw, 1.75rem);
+  line-height: 1.5;
+}
+.afterword p { margin: 0 0 1em; }
