@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>가장 고요한 마침표 | 다시 첫페이지</title>
+  <meta name="description" content="소금기 하나 없이 밋밋해서, 가장 고요한 마침표가 된다고">
+  <link rel="canonical" href="https://dasi-first-page.pages.dev/works/quietest-period/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="다시 첫페이지">
+  <meta property="og:title" content="가장 고요한 마침표">
+  <meta property="og:description" content="소금기 하나 없이 밋밋해서, 가장 고요한 마침표가 된다고">
+  <meta property="og:url" content="https://dasi-first-page.pages.dev/works/quietest-period/">
+  <meta property="og:image" content="https://dasi-first-page.pages.dev/works/quietest-period/cover.jpg">
+  <meta property="og:image:alt" content="햇살이 비치는 방의 물컵과 가지런히 놓인 신발">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead"><a class="brand" href="/">다시 첫페이지</a><a href="/#works">작품 목록</a></header>
+  <main>
+    <article class="sheet">
+      <div class="work-heading">
+        <img class="cover" src="cover.jpg" width="1200" height="1200" alt="햇살이 비치는 방의 물컵과 가지런히 놓인 신발">
+        <div>
+          <h1>가장 고요한 마침표</h1>
+          <p class="byline">다시 첫페이지</p>
+        </div>
+      </div>
+      <section class="player" aria-labelledby="listen-title">
+        <h2 id="listen-title">노래 듣기</h2>
+        <audio aria-labelledby="listen-title" controls preload="metadata" src="song.mp3">
+          <a href="song.mp3">MP3로 듣기</a>
+        </audio>
+        <p id="audio-error" role="status" hidden>노래를 불러오지 못했어요. <a href="song.mp3">MP3로 열기</a></p>
+      </section>
+      <div class="lyrics" aria-label="시 본문">
+        <p class="verse">누군가 죽음은 싱거운 단어라 했다<br>
+          소금기 하나 없이 밋밋해서<br>
+          시의 문장에는 어울리지 않는다고<br>
+          그럴 만도 하다<br>
+          삶은 늘 혀끝이 얼얼하도록 짰으니까</p>
+        <p class="verse">울음은 짙은 소금물을 닮았고<br>
+          사랑은 붉은 상처처럼 맵고 뜨거웠다<br>
+          우리는 저마다 요란한 양념을 쳐가며<br>
+          하루라는 국물을 끝없이 졸여댔으니</p>
+        <p class="verse">그런데 막상 그날이 오면<br>
+          세상은 거짓말처럼 간을 잃는다<br>
+          끓어오르던 숨결이 툭, 멎고<br>
+          미처 다 마시지 못한 물컵 옆으로<br>
+          오후의 햇살만 무심하게 기울어질 뿐</p>
+        <p class="verse">불 꺼진 현관에 가지런히 놓인 신발 한 켤레처럼<br>
+          가장 치열하게 살다 간의 끝에는<br>
+          놀라울 만큼 아무런 과장이 없다</p>
+        <p class="verse">마침내 체온이 방의 온도와 같아질 때<br>
+          비로소 알 것 같다<br>
+          누군가 죽음은 싱거운 단어라 했다<br>
+          소금기 하나 없이 밋밋해서<br>
+          가장 고요한 마침표가 된다고</p>
+      </div>
+    </article>
+  </main>
+  <script>
+    const player = document.querySelector('audio');
+    const errorMessage = document.querySelector('#audio-error');
+    player.addEventListener('error', () => { errorMessage.hidden = false; });
+  </script>
+</body>
+</html>
