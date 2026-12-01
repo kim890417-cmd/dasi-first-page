@@ -134,3 +134,16 @@ h1 { margin: 0; font-weight: 600; line-height: 1.28; }
 }
 .work-group > h3 { margin: 0; font-size: 1.35rem; }
 .work-group > p { margin: .45rem 0 0; color: var(--muted); line-height: 1.7; }
+
+.work-jumps { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+.work-jumps a {
+  padding: .55rem .9rem;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+  background: #e8e6da;
+  text-decoration: none;
+}
+.work-jumps a:hover { border-color: var(--green); text-decoration: underline; }
+.work-group h3 { scroll-margin-top: 1.25rem; }
+.afterword { max-width: 37rem; line-height: 1.95; }
+.afterword p { margin-bottom: 1.25em; }
