@@ -44,7 +44,7 @@ a { color: inherit; }
   word-break: keep-all;
 }
 .eyebrow { margin: 0 0 1rem; color: var(--muted); font-size: .875rem; letter-spacing: .12em; }
-h1, h2, h3 { font-family: var(--serif); }
+h1, h2, h3, h4 { font-family: var(--serif); }
 h1 { margin: 0; font-weight: 600; line-height: 1.28; }
 .feature h1 { font-size: clamp(2.25rem, 5vw, 4.5rem); letter-spacing: -.045em; }
 .excerpt { font-family: var(--serif); line-height: 1.9; color: var(--muted); margin-block: 1.25rem 1.75rem; }
@@ -70,8 +70,8 @@ h1 { margin: 0; font-weight: 600; line-height: 1.28; }
 }
 .work-card { display: block; text-decoration: none; }
 .work-card img { border: 1px solid var(--rule); }
-.work-card h3 { margin: .9rem 0 .4rem; font-size: 1.2rem; }
-.work-card:hover h3 { text-decoration: underline; text-underline-offset: .25em; }
+.work-card h4 { margin: .9rem 0 .4rem; font-size: 1.2rem; }
+.work-card:hover h4 { text-decoration: underline; text-underline-offset: .25em; }
 .work-card p { margin: 0; color: var(--muted); line-height: 1.7; }
 
 .sheet { max-width: 58rem; margin: clamp(2rem, 6vw, 5rem) auto; }
@@ -125,3 +125,12 @@ h1 { margin: 0; font-weight: 600; line-height: 1.28; }
   line-height: 1.5;
 }
 .afterword p { margin: 0 0 1em; }
+
+.work-group { margin-top: 2rem; }
+.work-group + .work-group {
+  margin-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-top: 2rem;
+  border-top: 1px solid var(--rule);
+}
+.work-group > h3 { margin: 0; font-size: 1.35rem; }
+.work-group > p { margin: .45rem 0 0; color: var(--muted); line-height: 1.7; }
