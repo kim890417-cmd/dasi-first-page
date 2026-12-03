@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>고마움을 건네는 오늘 | 다시 첫페이지</title>
+  <meta name="description" content="겨울이 오기 전에">
+  <link rel="canonical" href="https://dasi-first-page.pages.dev/works/words-of-thanks/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="다시 첫페이지">
+  <meta property="og:title" content="고마움을 건네는 오늘">
+  <meta property="og:description" content="겨울이 오기 전에">
+  <meta property="og:url" content="https://dasi-first-page.pages.dev/works/words-of-thanks/">
+  <meta property="og:image" content="https://dasi-first-page.pages.dev/works/words-of-thanks/cover.jpg">
+  <meta property="og:image:alt" content="늦가을의 빛이 닿은 편지와 푸른 가지">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="masthead"><a class="brand" href="/">다시 첫페이지</a><a href="/#works">작품 목록</a></header>
+  <main>
+    <article class="sheet">
+      <div class="work-heading">
+        <img class="cover" src="cover.jpg" width="1200" height="1200" alt="늦가을의 빛이 닿은 편지와 푸른 가지">
+        <div>
+          <h1>고마움을 건네는 오늘</h1>
+          <p class="subtitle">겨울이 오기 전에</p>
+          <p class="byline">다시 첫페이지</p>
+        </div>
+      </div>
+      <section class="player" aria-labelledby="listen-title">
+        <h2 id="listen-title">노래 듣기</h2>
+        <audio aria-labelledby="listen-title" controls preload="metadata" src="song.mp3">
+          <a href="song.mp3">MP3로 듣기</a>
+        </audio>
+        <p id="audio-error" role="status" hidden>노래를 불러오지 못했어요. <a href="song.mp3">MP3로 열기</a></p>
+      </section>
+      <div class="lyrics" aria-label="시 본문">
+        <p class="verse">겨울이 온 뒤에야 비로소 푸름을 알듯<br>
+          늘 곁에 있을 줄 알았지,<br>
+          내일이 영원할 줄 알았지</p>
+        <p class="verse">쏟아지는 알림 속에<br>
+          가장 짧은 그 말을 접어둔다<br>
+          서랍 속 깊은 곳에 먼지만 쌓여간다</p>
+        <p class="verse">세상이 등을 돌려도 묵묵히 곁을 지킨 온기<br>
+          작은 친절과 말 없는 헌신이<br>
+          오늘도 흔들리는 나를 버티게 해</p>
+        <p class="verse">고마워<br>
+          더 늦기 전에 건네는 오늘의 언어<br>
+          마음에만 가둬두면 빛바랠 뿐이니까</p>
+        <p class="verse">입 밖으로 꺼내는 순간<br>
+          누군가를 살리는 숨결<br>
+          잠들기 전 떠올려 본다<br>
+          내 마음을 가난하지 않게 하는 세 사람</p>
+        <p class="verse">겨울이 오기 전에 그 푸름을 먼저 부르듯<br>
+          오늘, 가장 빛나는 언어로<br>
+          고마워, 정말 고마워</p>
+      </div>
+    </article>
+  </main>
+  <script>
+    const player = document.querySelector('audio');
+    const errorMessage = document.querySelector('#audio-error');
+    player.addEventListener('error', () => { errorMessage.hidden = false; });
+  </script>
+</body>
+</html>
